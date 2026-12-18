@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+data/*.csv
+data/*.zip
+models/*.joblib
+outputs/processed_orders.csv
